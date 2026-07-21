@@ -2,7 +2,7 @@ FROM httpd:2.4
 
 LABEL maintainer="linshare@linagora.com"
 
-ARG VERSION="6.5.3"
+ARG VERSION="6.5.4"
 ARG CHANNEL="releases"
 # The new UI is only published to the snapshots repo (no release builds yet)
 ARG NEW_UI_VERSION="6.5.4-SNAPSHOT"
